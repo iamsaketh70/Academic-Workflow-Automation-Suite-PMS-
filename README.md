@@ -239,7 +239,7 @@ Serve the `frontend/dist` folder with a static server or configure your backend 
 
 ---
 
-## Standout Features (Resume Highlights)
+## Standout Features
 
 1. **AI Design Assistant** – NLP-based theme switching, colorblind modes, component discovery  
 2. **Analytics Dashboard** – Recharts-based charts (submission timeline, grade distribution, department stats)  
